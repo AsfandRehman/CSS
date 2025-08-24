@@ -1,0 +1,43 @@
+li {
+   display: inline;
+   margin-right: 10px;
+   margin-left: 10%;
+   cursor: pointer;
+   font-size: xx-large;
+   text-decoration: underline red;
+}
+li:hover{
+    background-color: black;
+    color: white;
+    opacity: 0.4;
+}
+p{
+    word-spacing: 70px;
+    overflow-y: scroll;
+    width: 10%;
+    max-height: 350px;
+}
+p::first-letter{
+    background-color: red;
+    color: yellow;
+    font-size: 32pt;
+}
+.focus:focus{
+    background-color: blue;
+}
+.p2{
+    box-shadow: rgba(4, 240, 4, 0) 0px 19px 18px, rgba(25, 236, 6, 0.856) 0px 15px 12px;
+}
+.p2::after{
+    content: " asfand";
+}
+.p2::before{
+    content: "asfand ";
+}
+*{
+    background-image: url("/8.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-height: 800px;
+    max-width: 800px;
+}
